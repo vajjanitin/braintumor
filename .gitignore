@@ -1,0 +1,8 @@
+**/.venv/
+**/venv/
+**/venv311/
+.vscode/
+__pycache__/
+*.pyc
+node_modules/
+BrainTumorClass/models/advanced_autoencoder.keras
